@@ -10,8 +10,8 @@
 
 ## Совместимость
 * **Версия Minecraft:** 1.21.1
-* **Версия мода:** Playable Dragons `3.18.0` (и близкие версии)
-* **Перевод основного мода:** для русификации базового мода *Book of Dragons* рекомендуется дополнительно установить мод [Book of dragons Translated](https://curseforge.com).
+* **Версия мода:** Playable Dragons `3.18.0`
+* **Перевод основного мода:** для русификации базового мода *Book of Dragons* рекомендуется дополнительно установить мод [Book of dragons Translated]([https://curseforge.com](https://www.curseforge.com/minecraft/mc-mods/book-of-dragons-translated)).
 
 ---
 
